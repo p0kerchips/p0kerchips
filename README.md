@@ -1,2 +1,4 @@
-<img width="460" height="460" alt="image-37b9-gradientmap pro" src="https://github.com/user-attachments/assets/50a1e96f-a5d3-4568-8659-d82ef6ffad2e" />
-wip meow
+<p align="center">
+  <img width="598" height="598" alt="image" src="https://github.com/user-attachments/assets/2028e6bf-4501-4b0a-ae75-ab52940a5c85" />
+
+kill me i hate this
